@@ -14,3 +14,5 @@ Front-end demo only — no backend; WhatsApp/biometric simulated until client ac
 Mature muted slate/steel/deep-navy palette (no bright/shining colours), adaptive phone/tablet/laptop/foldable/landscape, one-screen role login, guided tour clamped above bottom nav with resize/arrow-key support, bottom-sheet forms on mobile, broader global search.
 
 Update v3: minimal transparent SVG logo/wordmark + premium mature ivory/charcoal/bronze theme.
+
+- 2026-12-27 futuristic professional redesign: charcoal/ivory/bronze only, line SVG icons (no emoji), dark glass sidebar/login, modern cards/charts.
