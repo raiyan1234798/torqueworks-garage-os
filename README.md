@@ -9,3 +9,6 @@ Market garage software (job-card/CRM/workshop systems) standard: vehicle/custome
 Body shop, painting, mechanical, electrical/audio/lighting; job cards + print; quotations + WhatsApp approval demo; work progress; parts/vendors/PO; invoices GST PDF/thermal/WhatsApp text; profit/expense separate; workforce, attendance 9–7, late adjust, OT 7–9 hourly, payroll/incentive option; permission checkbox board; guided tour; adaptive UI; one-tap role login.
 
 Front-end demo only — no backend; WhatsApp/biometric simulated until client access/hardware.
+
+## Update — responsive professional polish (27 Dec 2026)
+Mature muted slate/steel/deep-navy palette (no bright/shining colours), adaptive phone/tablet/laptop/foldable/landscape, one-screen role login, guided tour clamped above bottom nav with resize/arrow-key support, bottom-sheet forms on mobile, broader global search.
