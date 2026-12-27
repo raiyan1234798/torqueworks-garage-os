@@ -12,3 +12,5 @@ Front-end demo only — no backend; WhatsApp/biometric simulated until client ac
 
 ## Update — responsive professional polish (27 Dec 2026)
 Mature muted slate/steel/deep-navy palette (no bright/shining colours), adaptive phone/tablet/laptop/foldable/landscape, one-screen role login, guided tour clamped above bottom nav with resize/arrow-key support, bottom-sheet forms on mobile, broader global search.
+
+Update v3: minimal transparent SVG logo/wordmark + premium mature ivory/charcoal/bronze theme.
